@@ -1,0 +1,15 @@
+Method: Pandas Chunk
+Total Rows: 55423856
+Total Fare Amount: 628786173.7400006
+Execution Time: 184.67 seconds
+-----------------------------------
+Method: Dask
+Total Rows: 55423856
+Total Fare Amount: 628786173.74
+Execution Time: 285.90 seconds
+-----------------------------------
+Method: Compressed Read
+Total Rows: 55423856
+Total Fare Amount: 628786173.74
+Execution Time: 322.87 seconds
+-----------------------------------
